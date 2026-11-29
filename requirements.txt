@@ -1,0 +1,9 @@
+streamlit==1.65.0
+pandas
+numpy
+scikit-learn
+joblib
+plotly
+nltk
+requests
+reportlab>=4.2,<5
